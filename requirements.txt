@@ -1,0 +1,19 @@
+
+# Numerical computing and data manipulation
+numpy
+pandas
+scipy
+
+# Data visualization
+matplotlib
+seaborn
+
+# EEG processing
+mne
+
+# Machine learning
+scikit-learn
+
+# Development and experimentation
+jupyter
+ipykernel
